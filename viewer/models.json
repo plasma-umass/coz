@@ -28,12 +28,8 @@
         { "id": "gpt-5.4-nano", "label": "GPT-5.4 nano" },
         { "id": "gpt-5.2", "label": "GPT-5.2" },
         { "id": "gpt-5.1", "label": "GPT-5.1" },
-        { "id": "gpt-5", "label": "GPT-5" },
-        { "id": "gpt-5-mini", "label": "GPT-5 mini" },
-        { "id": "gpt-5-nano", "label": "GPT-5 nano" },
         { "id": "gpt-4.1", "label": "GPT-4.1" },
-        { "id": "gpt-4.1-mini", "label": "GPT-4.1 mini" },
-        { "id": "o3", "label": "o3" }
+        { "id": "gpt-4.1-mini", "label": "GPT-4.1 mini" }
       ]
     },
     "bedrock": {
@@ -64,7 +60,11 @@
     "openai": {
       "o3-mini": "gpt-5.4-mini",
       "o4-mini": "gpt-5.2",
-      "gpt-4.1-nano": "gpt-5.4-nano"
+      "gpt-4.1-nano": "gpt-5.4-nano",
+      "gpt-5": "gpt-5.5",
+      "gpt-5-mini": "gpt-5.4-mini",
+      "gpt-5-nano": "gpt-5.4-nano",
+      "o3": "gpt-5.5"
     },
     "bedrock": {
       "anthropic.claude-opus-4-20250514-v1:0": "global.anthropic.claude-opus-5-5",
